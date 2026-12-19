@@ -4,10 +4,10 @@
     "url": "https://delonghi.vn",
     "icon": "https://icons.duckduckgo.com/ip3/delonghi.vn.ico",
     "slug": "de-longhi-vietnam",
-    "status": "up",
+    "status": "down",
     "uptime": "98.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.73%",
     "time": 1515,
@@ -18,7 +18,8 @@
     "dailyMinutesDown": {
       "2026-09-20": 607,
       "2026-09-19": 1440,
-      "2026-09-18": 177
+      "2026-09-18": 177,
+      "2026-12-19": 1
     }
   },
   {
@@ -26,10 +27,10 @@
     "url": "https://delonghi.co.th",
     "icon": "https://icons.duckduckgo.com/ip3/delonghi.co.th.ico",
     "slug": "de-longhi-thailand",
-    "status": "up",
+    "status": "down",
     "uptime": "98.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.73%",
     "time": 1793,
@@ -40,7 +41,8 @@
     "dailyMinutesDown": {
       "2026-09-20": 607,
       "2026-09-19": 1440,
-      "2026-09-18": 176
+      "2026-09-18": 176,
+      "2026-12-19": 1
     }
   },
   {
@@ -48,10 +50,10 @@
     "url": "https://kh.delonghi.com",
     "icon": "https://icons.duckduckgo.com/ip3/kh.delonghi.com.ico",
     "slug": "de-longhi-cambodia",
-    "status": "up",
+    "status": "down",
     "uptime": "98.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.73%",
     "time": 1267,
@@ -62,7 +64,8 @@
     "dailyMinutesDown": {
       "2026-09-20": 607,
       "2026-09-19": 1440,
-      "2026-09-18": 176
+      "2026-09-18": 176,
+      "2026-12-19": 1
     }
   },
   {
@@ -70,9 +73,9 @@
     "url": "https://id.delonghi.com",
     "icon": "https://icons.duckduckgo.com/ip3/id.delonghi.com.ico",
     "slug": "de-longhi-indonesia",
-    "status": "up",
+    "status": "down",
     "uptime": "98.73%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.73%",
@@ -84,7 +87,8 @@
     "dailyMinutesDown": {
       "2026-09-20": 607,
       "2026-09-19": 1440,
-      "2026-09-18": 176
+      "2026-09-18": 176,
+      "2026-12-19": 0
     }
   },
   {
@@ -131,9 +135,9 @@
     "url": "https://th.kenwoodworld.com",
     "icon": "https://icons.duckduckgo.com/ip3/th.kenwoodworld.com.ico",
     "slug": "kenwood-thailand",
-    "status": "up",
+    "status": "down",
     "uptime": "98.73%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.73%",
@@ -145,7 +149,8 @@
     "dailyMinutesDown": {
       "2026-09-20": 607,
       "2026-09-19": 1440,
-      "2026-09-18": 176
+      "2026-09-18": 176,
+      "2026-12-19": 0
     }
   },
   {
